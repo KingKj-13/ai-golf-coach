@@ -1,0 +1,36 @@
+# Node
+node_modules/
+dist/
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+
+# Data and artifacts (exclude heavy uploaded videos and generated certs from git)
+backend/data/videos/*.mp4
+backend/data/videos/*.webm
+backend/data/certs/*.pem
+!backend/data/models/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local runtime data (created when the app runs)
+backend/data/*.db
+backend/data/samples/
+backend/data/models/*.task
+
+# Machine-specific npm settings
+.npmrc
